@@ -1,0 +1,29 @@
+# Step 1: Model Loading & Inference
+torch
+transformers
+numpy
+
+# Step 2: YouTube Transcript Processing
+youtube-transcript-api
+spacy
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+yt-dlp
+
+# fastapi
+fastapi
+uvicorn[standard]
+pydantic
+
+streamlit
+
+pdfkit
+requests
+
+# agentic ai
+langchain
+langgraph
+langchain-community
+langchain-groq
+tavily-python
+
+python-dotenv

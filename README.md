@@ -66,7 +66,7 @@ json
 ```bash
 youtube-fact-checker/
 │
-├── final_claim_model_roberta/  # Downloaded local RoBERTa weights folder
+├── roberta_claim_classifier/  # Downloaded local RoBERTa weights folder
 │   ├── config.json
 │   ├── model.safetensors
 │   └── ...
@@ -84,6 +84,7 @@ youtube-fact-checker/
 ├── report_generator.py         # Document engine compiling HTML markup
 ├── .env                        # Private environment keys (Git ignored)
 ├── .gitignore
+├── Roberta_base.ipynb          # colab notebook code of the model 
 ├── requirements.txt
 └── README.md
 ```
@@ -203,7 +204,7 @@ roberta-base-model (google colab code):
 
 ### A sample result looks like:
 
-![Demo Screenshot](https://github.com/AyushRawat1718/youtube-fact-checker/blob/main/Screenshot/Screenshot1718.png)
+![Demo Screenshot](https://drive.google.com/file/d/1IukqIiB9tsYoXfm-I0Q0Dyle61BWMlgp/view?usp=sharing)
 
 ---
 

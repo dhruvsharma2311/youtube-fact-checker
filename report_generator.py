@@ -136,8 +136,20 @@ def render_html_report(report: Dict) -> str:
 # SAVE HTML FILE WITH SAFE FILENAME
 # -------------------------------------------------
 def save_html_report(report: Dict, out_path: str):
-    safe_path = make_safe_filename(out_path)
+    # 1. Extract the directory (e.g., "reports") and the filename (e.g., "report_123.html")
+    directory = os.path.dirname(out_path) or "reports"
+    filename = os.path.basename(out_path)
+    
+    # 2. Create the folder if it doesn't exist
+    os.makedirs(directory, exist_ok=True)
+    
+    # 3. Clean ONLY the filename so we don't break the folder slashes
+    safe_filename = make_safe_filename(filename)
+    
+    # 4. Rejoin the safe filename with the folder path
+    safe_path = os.path.join(directory, safe_filename)
 
+    # 5. Save the file
     html = render_html_report(report)
     with open(safe_path, "w", encoding="utf-8") as f:
         f.write(html)

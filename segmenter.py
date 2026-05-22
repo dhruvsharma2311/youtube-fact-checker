@@ -24,6 +24,8 @@ def get_video_id(url_or_id: str) -> str:
         return url_or_id.split("watch?v=")[1][:11]
     if "youtu.be/" in url_or_id:
         return url_or_id.split("youtu.be/")[1][:11]
+    elif "/shorts/" in url_or_id:                           # <-- ADDED THIS for yt shorts
+        return url_or_id.split("/shorts/")[1][:11]          
     return url_or_id  # assume it's already a raw video ID
  
  

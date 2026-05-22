@@ -88,17 +88,37 @@ def get_video_sentences(url_or_id: str) -> list[str]:
     
     full_text = re.sub(r'\s+', ' ', full_text).strip()
  
-    # --- Split into sentences using spaCy and filter noise ---
+# 1. First, try standard spaCy splitting (works great for manually uploaded captions with periods)
     doc = nlp(full_text)
-    sentences = [sent.text.strip() for sent in doc.sents if len(sent.text.split()) > 3]
- 
-    print(f"✅ Extracted {len(sentences)} sentences.")
-    return sentences
+    raw_sentences = [sent.text.strip() for sent in doc.sents]
+
+    final_sentences = []
+    
+    # 2. Safety Net for Auto-Captions (The Sliding Window)
+    MAX_WORDS = 125
+    OVERLAP = 25
+
+    for sent in raw_sentences:
+        words = sent.split()
+        
+        # If spaCy found a normal-sized sentence, keep it
+        if len(words) <= MAX_WORDS:
+            if len(words) > 3:  # Still filter out tiny 2-word noises
+                final_sentences.append(sent)
+        else:
+            # If spaCy failed and made a massive run-on sentence, chunk it manually
+            for i in range(0, len(words), MAX_WORDS - OVERLAP):
+                chunk = " ".join(words[i : i + MAX_WORDS])
+                if len(chunk.split()) > 3:
+                    final_sentences.append(chunk)
+
+    print(f"✅ Success! Extracted {len(final_sentences)} segments.")
+    return final_sentences
  
  
 # --- Test ---
 if __name__ == "__main__":
-    test_input = "iMtXqTmfta0"  # replace with any YouTube ID or URL
+    test_input = "od-CBzWlVhY"  # replace with any YouTube ID or URL
  
     sentences = get_video_sentences(test_input)
  

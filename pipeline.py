@@ -74,7 +74,7 @@ def run_pipeline(video_id: str):
 
 # Standalone test
 if __name__ == "__main__":
-    test_id = "Ks-_Mh1QhMc"
+    test_id = "od-CBzWlVhY"
     result = run_pipeline(test_id)
 
     print("\n=== FINAL REPORT ===")

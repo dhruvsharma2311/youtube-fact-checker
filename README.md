@@ -287,6 +287,14 @@ roberta-base-model (google colab code):
 
 ---
 
+##  Future Improvisations 
+1. Chunking of the transcript is random does not capture semantic meaning of the chunk
+   future addition - Semantic Search 
+2. This project works well for youtube shorts but takes longer time for analyzing and 
+   verifying long duration videos > 4 minutes 
+
+---
+
 ## 🤝 Contributing
 
 Contributions are warmly welcomed!

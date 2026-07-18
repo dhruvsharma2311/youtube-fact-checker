@@ -17,7 +17,7 @@ An end-to-end, production-grade **Agentic AI Fact-Checking System** that extract
 
 ---
 ### 📹 Live Video Demo 
-👉 **[Watch the 2-minute Loom Video Demo Here] (INSERT_YOUR_LOOM_LINK_HERE)**
+👉 **[Watch the Video] (https://drive.google.com/file/d/1JrIGeh0M9zieTdl0ZL8WNJMQMPmCxkvp/view?usp=sharing)**
 
 ---
 
@@ -290,7 +290,7 @@ roberta-base-model (google colab code):
 ##  Future Improvisations 
 1. Chunking of the transcript is random does not capture semantic meaning of the chunk
    future addition - Semantic Search 
-2. This project works well for youtube shorts but takes longer time for analyzing and 
+3. This project works well for youtube shorts but takes longer time for analyzing and 
    verifying long duration videos > 4 minutes 
 
 ---

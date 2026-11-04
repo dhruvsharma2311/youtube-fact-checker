@@ -17,7 +17,7 @@ An end-to-end, production-grade **Agentic AI Fact-Checking System** that extract
 
 ---
 ### 📹 Live Video Demo 
-👉 **[Watch the Video] (https://drive.google.com/file/d/1JrIGeh0M9zieTdl0ZL8WNJMQMPmCxkvp/view?usp=sharing)**
+👉 **[Watch the Video] (https://drive.google.com/file/d/1U_4ix-Zd7uIKLbgD89uWkh6Ig2XY-cf4/view?usp=sharing)**
 
 ---
 
